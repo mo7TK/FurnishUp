@@ -80,11 +80,6 @@ cd frontend
 npm start
 ```
 
-6. **Accéder à l’application**
-
-- Frontend : http://localhost:5173
-- Backend : http://localhost:5000
-
 ## 📦 Déploiement
 
 Ce projet peut être déployé sur :
